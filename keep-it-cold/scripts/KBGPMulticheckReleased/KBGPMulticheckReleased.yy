@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"KBGPMulticheckReleased",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"KBGPMulticheckReleased",
+  "parent":{
+    "name":"Input",
+    "path":"folders/Scripts/Input.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

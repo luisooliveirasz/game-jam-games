@@ -1,0 +1,1 @@
+audio_play_sound(snSister, 0, 0);

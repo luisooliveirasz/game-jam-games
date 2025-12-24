@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"KeyboardMulticheckReleased",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"KeyboardMulticheckReleased",
+  "parent":{
+    "name":"Input",
+    "path":"folders/Scripts/Input.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

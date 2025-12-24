@@ -1,0 +1,1 @@
+if (DEBUG) Print(StringConcat("Object ", object_get_name(object_index), " ", "deleted."));

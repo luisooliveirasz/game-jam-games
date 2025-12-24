@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Quadrilateral",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Quadrilateral",
+  "parent":{
+    "name":"Constructors",
+    "path":"folders/Scripts/Constructors.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

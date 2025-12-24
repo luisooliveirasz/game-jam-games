@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"DebugDrawText",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"DebugDrawText",
+  "parent":{
+    "name":"Debug",
+    "path":"folders/Scripts/Global/Debug.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

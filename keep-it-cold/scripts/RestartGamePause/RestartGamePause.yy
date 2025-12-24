@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"RestartGamePause",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"RestartGamePause",
+  "parent":{
+    "name":"Menu",
+    "path":"folders/Scripts/UI/Menu.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

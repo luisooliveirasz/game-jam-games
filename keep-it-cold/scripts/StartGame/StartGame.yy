@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"StartGame",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"StartGame",
+  "parent":{
+    "name":"Menu",
+    "path":"folders/Scripts/UI/Menu.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

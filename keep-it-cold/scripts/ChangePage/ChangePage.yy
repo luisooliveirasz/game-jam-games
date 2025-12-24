@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ChangePage",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ChangePage",
+  "parent":{
+    "name":"Menu",
+    "path":"folders/Scripts/UI/Menu.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
