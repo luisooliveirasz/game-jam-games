@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mMenu2",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":65.45454,
+  "exportDir":"",
+  "name":"mMenu2",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Audio/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mMenu2.ogg",
+  "volume":1.0,
+}

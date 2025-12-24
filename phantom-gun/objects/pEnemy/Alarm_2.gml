@@ -1,0 +1,1 @@
+knockbackResistence = knockbackMaxResistence;

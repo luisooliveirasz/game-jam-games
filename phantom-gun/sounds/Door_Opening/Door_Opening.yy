@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Door_Opening",
+  "audioGroupId":{
+    "name":"agSFX",
+    "path":"audiogroups/agSFX",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.499433,
+  "exportDir":"",
+  "name":"Door_Opening",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Audio/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Door_Opening.ogg",
+  "volume":1.0,
+}

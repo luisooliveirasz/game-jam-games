@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Sucking_Loop",
+  "audioGroupId":{
+    "name":"agSFX",
+    "path":"audiogroups/agSFX",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":13.251474,
+  "exportDir":"",
+  "name":"Sucking_Loop",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Audio/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Sucking_Loop.ogg",
+  "volume":1.0,
+}

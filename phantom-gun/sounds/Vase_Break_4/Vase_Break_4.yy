@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Vase_Break_4",
+  "audioGroupId":{
+    "name":"agSFX",
+    "path":"audiogroups/agSFX",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.68619,
+  "exportDir":"",
+  "name":"Vase_Break_4",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Audio/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Vase_Break_4.ogg",
+  "volume":1.0,
+}

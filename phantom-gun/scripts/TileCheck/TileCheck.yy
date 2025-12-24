@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"TileCheck",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"TileCheck",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

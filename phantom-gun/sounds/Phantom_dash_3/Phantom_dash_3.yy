@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Phantom_dash_3",
+  "audioGroupId":{
+    "name":"agSFX",
+    "path":"audiogroups/agSFX",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.68093,
+  "exportDir":"",
+  "name":"Phantom_dash_3",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Audio/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Phantom_dash_3.ogg",
+  "volume":1.0,
+}

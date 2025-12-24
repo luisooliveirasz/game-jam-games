@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Cleanser_Loop",
+  "audioGroupId":{
+    "name":"agSFX",
+    "path":"audiogroups/agSFX",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":5.077846,
+  "exportDir":"",
+  "name":"Cleanser_Loop",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Audio/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Cleanser_Loop.ogg",
+  "volume":1.0,
+}

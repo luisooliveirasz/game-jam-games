@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PubsubManager",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PubsubManager",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
