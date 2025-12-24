@@ -1,0 +1,1 @@
+draw_sprite_ext(sprite_index, image_index, round(x), ceil(y), image_xscale, image_yscale, ang, image_blend, image_alpha);

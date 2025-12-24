@@ -1,0 +1,31 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mGameplay",
+  "audioGroupId":{
+    "name":"musicgroup",
+    "path":"audiogroups/musicgroup",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "ConfigValues":{
+    "Debug":{
+      "audioGroupId":"{\"name\":\"musicgroup\",\"path\":\"audiogroups/musicgroup\"}",
+    },
+  },
+  "conversionMode":0,
+  "duration":100.38068,
+  "exportDir":"",
+  "name":"mGameplay",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mGameplay.ogg",
+  "volume":1.0,
+}

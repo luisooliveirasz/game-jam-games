@@ -1,0 +1,31 @@
+{
+  "$GMSound":"v2",
+  "%Name":"menu_intro",
+  "audioGroupId":{
+    "name":"musicgroup",
+    "path":"audiogroups/musicgroup",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "ConfigValues":{
+    "Debug":{
+      "audioGroupId":"{\"name\":\"musicgroup\",\"path\":\"audiogroups/musicgroup\"}",
+    },
+  },
+  "conversionMode":0,
+  "duration":71.62499,
+  "exportDir":"",
+  "name":"menu_intro",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"menu_intro.ogg",
+  "volume":1.0,
+}

@@ -1,0 +1,31 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snSwitchMenu",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":4,
+  "ConfigValues":{
+    "Debug":{
+      "audioGroupId":"{\"name\":\"audiogroup_default\",\"path\":\"audiogroups/audiogroup_default\"}",
+    },
+  },
+  "conversionMode":0,
+  "duration":0.187562,
+  "exportDir":"",
+  "name":"snSwitchMenu",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snSwitchMenu.ogg",
+  "volume":1.0,
+}

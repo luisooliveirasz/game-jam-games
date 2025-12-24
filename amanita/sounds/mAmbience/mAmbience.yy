@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mAmbience",
+  "audioGroupId":{
+    "name":"musicgroup",
+    "path":"audiogroups/musicgroup",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":161.00006,
+  "exportDir":"",
+  "name":"mAmbience",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mAmbience.ogg",
+  "volume":1.0,
+}

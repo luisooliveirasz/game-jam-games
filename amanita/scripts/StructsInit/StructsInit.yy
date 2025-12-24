@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"StructsInit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"StructsInit",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
